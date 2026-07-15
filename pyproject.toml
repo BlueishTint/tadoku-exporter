@@ -1,0 +1,44 @@
+[project]
+name = "tadoku-exporter"
+version = "0.1.0"
+description = "Export Tadoku's free book library to PDFs and/or images."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+authors = [{ name = "BlueishTint" }]
+maintainers = [{ name = "BlueishTint" }]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = [
+    "tadoku",
+    "japanese",
+    "graded readers",
+    "export",
+    "download",
+    "scrape",
+    "scraping",
+    "pdf",
+    "cli",
+]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Development Status :: 1 - Planning",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: 3.16",
+    "Topic :: Education",
+    "Topic :: Utilities",
+    "Typing :: Typed",
+]
+
+[project.scripts]
+tadoku-exporter = "tadoku_exporter:main"
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
