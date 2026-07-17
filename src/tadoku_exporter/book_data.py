@@ -76,7 +76,7 @@ class Level(StrEnum):
         diff = self._compare(value)
         return diff < 0 if diff is not NotImplemented else NotImplemented
 
-    def __lte__(self, value: str) -> bool:
+    def __le__(self, value: str) -> bool:
         diff = self._compare(value)
         return diff <= 0 if diff is not NotImplemented else NotImplemented
 
