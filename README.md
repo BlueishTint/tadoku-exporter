@@ -39,9 +39,9 @@ export/
 
 Passing the `--cbz` flag will make each book into an uncompressed .cbz file, which can easily be imported into a reader, or OCRed using mokuro. Note that this automatically processes the PDFs into images as well.
 
-You can export individual levels with the `--level` parameter, which can be used multiple times:
+You can export individual levels with the `--level` (`-l`) parameter, which can be used multiple times:
 
 ```
 uvx tadoku-exporter --level start ./export
-uvx tadoku-exporter --level zero --level four ./export
+uvx tadoku-exporter -l zero -l four ./export
 ```
