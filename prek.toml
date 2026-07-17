@@ -1,0 +1,20 @@
+[[repos]]
+repo = "builtin"
+hooks = [
+    { id = "end-of-file-fixer" },
+    { id = "trailing-whitespace" },
+    { id = "check-vcs-permalinks" },
+    { id = "detect-private-key" },
+    { id = "check-added-large-files" },
+]
+
+[[repos]]
+repo = "https://github.com/astral-sh/ruff-pre-commit"
+rev = "v0.15.22"
+hooks = [{ id = "ruff-check" }, { id = "ruff-format" }]
+
+[[repos]]
+repo = "local"
+hooks = [
+    { id = "pyright", name = "pyright", entry = "uv run pyright", language = "system", pass_filenames = false },
+]
