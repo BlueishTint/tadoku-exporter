@@ -1,8 +1,10 @@
-# Tadoku Exporter
+# Tadoku Exporter (IN-PROGRESS)
 
 Export Tadoku's free book library to PDFs and/or images.
 
 ## Usage
+
+Nothing actually works right now, but this is how it is intended to work once completed. Subject to change, of course.
 
 The recommended way to use tadoku-exporter is with [uv](https://docs.astral.sh/uv/getting-started/installation/). After installing uv, you can use uvx to run tadoku-exporter:
 
