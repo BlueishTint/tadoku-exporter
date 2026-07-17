@@ -58,5 +58,5 @@ dev = [
 ]
 
 [tool.pyright]
-strict = ["**/**"]
+typeCheckingMode = "strict"
 pythonPlatform = "All"
