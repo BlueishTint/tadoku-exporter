@@ -1,4 +1,4 @@
-# Tadoku Exporter (IN-PROGRESS)
+# Tadoku Exporter (IN PROGRESS)
 
 Export Tadoku's free book library to PDFs and/or images.
 
