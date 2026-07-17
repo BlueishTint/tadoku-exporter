@@ -130,7 +130,6 @@ def _parse_book(book_item: Tag, seen_titles: set[str]) -> BookData:
 
         title = _jp_to_rm(title_a_tag.text)
 
-    seen_titles.add(title)
     return BookData(book_id, title, level)
 
 
@@ -147,7 +146,11 @@ def parse_free_books(page_content: str) -> list[BookData]:
 
     seen_titles: set[str] = set()
 
-    return [
-        _parse_book(book_item, seen_titles)
-        for book_item in soup.find_all("div", attrs={"class": "freebooks-book-item"})
-    ]
+    books: list[BookData] = []
+
+    for book_item in soup.find_all("div", attrs={"class": "freebooks-book-item"}):
+        book = _parse_book(book_item, seen_titles)
+        seen_titles.add(book.title)
+        books.append(book)
+
+    return books

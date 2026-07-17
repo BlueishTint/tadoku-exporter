@@ -1,10 +1,11 @@
 from dataclasses import dataclass
 from enum import StrEnum, auto
+from functools import lru_cache
 
 from httpx import URL
 
 
-@dataclass
+@dataclass(frozen=True, slots=True)
 class BookData:
     id: int
     title: str
@@ -54,8 +55,9 @@ class Level(StrEnum):
                 )
 
     @classmethod
-    def all(cls) -> list[Level]:
-        return [cls.START, cls.ZERO, cls.ONE, cls.TWO, cls.THREE, cls.FOUR, cls.FIVE]
+    @lru_cache(maxsize=1)
+    def _members(cls) -> tuple[Level, ...]:
+        return tuple(cls)
 
     def _compare(self, other: str) -> int:
         """

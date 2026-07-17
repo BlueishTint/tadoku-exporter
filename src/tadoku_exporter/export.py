@@ -11,6 +11,6 @@ def export(
     levels: Annotated[
         list[Level],
         Option("--level", "-l", help="Include this multiple times for multiple levels"),
-    ] = Level.all(),
+    ] = list(Level),
 ) -> None:
     pass
