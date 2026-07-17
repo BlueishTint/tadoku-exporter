@@ -20,7 +20,7 @@ export/
     │   └── book_title_b.pdf
     ├── 0-zero/
     │   └── book_title_c.pdf
-    ├── 1-one
+    ├── 1-one/
     └── ...
 ```
 
