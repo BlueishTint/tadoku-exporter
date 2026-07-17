@@ -28,7 +28,7 @@ keywords = [
 ]
 classifiers = [
     "Private :: Do Not Upload",
-    "Development Status :: 1 - Planning",
+    "Development Status :: 2 - Pre-Alpha",
     "Environment :: Console",
     "Intended Audience :: End Users/Desktop",
     "Intended Audience :: Education",
